@@ -1,0 +1,77 @@
+{
+  "fields": [
+    "id",
+    "area",
+    "mode",
+    "state",
+    "effective",
+    "reason"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "S1",
+      "area": "north",
+      "mode": "parallel",
+      "state": "signed",
+      "effective": "2026-08-03",
+      "reason": "phase1"
+    },
+    {
+      "id": "S2",
+      "area": "river",
+      "mode": "parallel",
+      "state": "signed",
+      "effective": "2026-08-03",
+      "reason": "phase1"
+    },
+    {
+      "id": "S3",
+      "area": "hill",
+      "mode": "parallel",
+      "state": "signed",
+      "effective": "2026-08-31",
+      "reason": "phase2"
+    },
+    {
+      "id": "S4",
+      "area": "north",
+      "mode": "serial",
+      "state": "signed",
+      "effective": "2026-09-07",
+      "reason": "fallback"
+    },
+    {
+      "id": "S5",
+      "area": "west",
+      "mode": "parallel",
+      "state": "proposed",
+      "effective": "2026-09-28",
+      "reason": "expand"
+    },
+    {
+      "id": "S6",
+      "area": "park",
+      "mode": "parallel",
+      "state": "proposed",
+      "effective": "2026-09-28",
+      "reason": "expand"
+    },
+    {
+      "id": "S7",
+      "area": "river",
+      "mode": "serial",
+      "state": "proposed",
+      "effective": "2026-09-28",
+      "reason": "fallback"
+    },
+    {
+      "id": "S8",
+      "area": "south",
+      "mode": "parallel",
+      "state": "signed",
+      "effective": "2026-08-31",
+      "reason": "phase2"
+    }
+  ]
+}

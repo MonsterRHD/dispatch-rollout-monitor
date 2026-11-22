@@ -1,0 +1,89 @@
+{
+  "fields": [
+    "id",
+    "area",
+    "station",
+    "start",
+    "end"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "M1",
+      "area": "north",
+      "station": "S1",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M2",
+      "area": "west",
+      "station": "S2",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M3",
+      "area": "hill",
+      "station": "S3",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M4",
+      "area": "river",
+      "station": "S4",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M5",
+      "area": "east",
+      "station": "S5",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M6",
+      "area": "south",
+      "station": "S6",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M7",
+      "area": "central",
+      "station": "S7",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M8",
+      "area": "park",
+      "station": "S8",
+      "start": "2026-08-01",
+      "end": ""
+    },
+    {
+      "id": "M9",
+      "area": "west",
+      "station": "S1",
+      "start": "2026-08-03",
+      "end": "2026-09-07"
+    },
+    {
+      "id": "M10",
+      "area": "east",
+      "station": "S4",
+      "start": "2026-08-31",
+      "end": ""
+    },
+    {
+      "id": "M11",
+      "area": "hill",
+      "station": "S1",
+      "start": "2026-09-07",
+      "end": ""
+    }
+  ]
+}

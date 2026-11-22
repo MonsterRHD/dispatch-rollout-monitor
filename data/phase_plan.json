@@ -1,0 +1,38 @@
+{
+  "fields": [
+    "id",
+    "phase",
+    "start",
+    "end",
+    "look_dates",
+    "horizon_days",
+    "benefit_minutes",
+    "harm_limit",
+    "alpha"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "PH1",
+      "phase": "phase1",
+      "start": "2026-08-03",
+      "end": "2026-08-31",
+      "look_dates": "2026-08-19,2026-09-08",
+      "horizon_days": "9",
+      "benefit_minutes": "3",
+      "harm_limit": "0.03",
+      "alpha": "0.05"
+    },
+    {
+      "id": "PH2",
+      "phase": "phase2",
+      "start": "2026-08-31",
+      "end": "2026-09-28",
+      "look_dates": "2026-09-16,2026-10-06",
+      "horizon_days": "9",
+      "benefit_minutes": "3",
+      "harm_limit": "0.03",
+      "alpha": "0.05"
+    }
+  ]
+}
