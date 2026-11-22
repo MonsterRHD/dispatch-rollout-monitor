@@ -10,3 +10,18 @@
 python3 inspect_records.py
 python3 -m unittest discover -s tests -v
 ```
+
+## 滚动放量复核
+
+`rollout_review/` 在上述资料上实现按观察轮次的可解释复核：暴露三分
+（直接放量/经共享站受影响/无影响）、按日期走满的结果窗口、登记门槛下的
+收益与保护项检验、共享影响面、以及本地模拟的核准/回落与哈希链审计日志。
+口径与命令见[复核说明](docs/review.md)。
+
+```sh
+python3 rollout_review/cli.py review
+python3 rollout_review/cli.py impact --area river --as-of 2026-09-27
+python3 rollout_review/cli.py status
+```
+
+处置只写本地 `runtime/`（已被 git 忽略），不修改登记资料，也不接真实派单系统。
